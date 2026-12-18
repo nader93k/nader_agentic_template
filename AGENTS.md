@@ -27,6 +27,7 @@ Apply these principles to every change in this repository.
 - **Simplicity.** Choose the simplest design that fits our setup.
 - **Practicality.** Keep code and documentation concise without sacrificing quality or readability.
 - **README readability.** Start every bullet point in `README.md` with the subject in bold.
+- **Spec readability.** Use short bullets throughout `spec/`. Start each with a bold subject followed by an em dash, as in `- **Subject** — Short statement.`
 - **Comments.** Explain what the code alone cannot convey, such as the reason for a decision, a constraint, or the meaning of a complex regular expression. If a specification already states a rule, link to it instead of repeating it in a comment.
 - **Precision.** Use exact names and numbers, and make precise claims. Avoid vague wording.
 - **Security.** We value software security and correct access control.
