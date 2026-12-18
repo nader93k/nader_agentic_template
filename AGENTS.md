@@ -15,6 +15,8 @@ The repository uses the following types of specifications.
 
 As a rule of thumb, an agent should be able to deliver the exact behaviour and quality expected of the product using only the contents of `spec/`.
 
+Keep specifications concise by omitting details that a frontier model can reasonably infer from context at runtime.
+
 Split specifications into separate Markdown files and subfolders under `spec/` as needed to keep each file focused and easy to read.
 
 ## Values
